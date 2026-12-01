@@ -4,7 +4,7 @@
 
 O **S-Bank** é um simulador de caixa eletrônico desenvolvido em **Java (Swing/AWT)** que transforma a lógica fundamental de programação em uma experiência visual moderna, segura e intuitiva.
 
-🌐 **Protótipo Interativo Online (GitHub Pages):** [Acesse o protótipo navegável do S-Bank](https://fernandaafaria.github.io/teste1/)  
+🌐 **Protótipo Interativo Online (GitHub Pages):** [Acesse o protótipo navegável do S-Bank](https://fernandaafaria.github.io/S-Bank/)  
 *(Versão web desenvolvida como protótipo interativo para demonstração rápida em navegadores e dispositivos móveis, sem necessidade de instalação).*
 
 ---
