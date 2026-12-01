@@ -57,8 +57,11 @@ O sistema relaciona os dados de cada conta através do índice ativo `c` (`0` ou
 static String[] numeros = {"0001", "0002"};
 static String[] senhas  = {"1234", "0000"};
 static double[] saldos  = {1000.0, 350.0};
+```
 
-## 4. Contas de Teste (Homologação)
+---
+
+##  4. Contas de Teste (Homologação)
 
 Para validação rápida das regras de autenticação, saldo e movimentações, o sistema já inicia carregado com duas contas:
 
@@ -69,8 +72,7 @@ Para validação rápida das regras de autenticação, saldo e movimentações, 
 
 ---
 
-
-## 5. Arquitetura e Infraestrutura
+##  5. Arquitetura e Infraestrutura
 
 ### Pré-requisitos
 * **Java Development Kit (JDK):** Versão 8 ou superior instalada.
@@ -80,10 +82,13 @@ Para validação rápida das regras de autenticação, saldo e movimentações, 
 
 1. **Clone o repositório:**
    ```bash
-   git clone [https://github.com/fernandaafaria/S-Bank.git](https://github.com/fernandaafaria/S-Bank.git)
+   git clone https://github.com/fernandaafaria/S-Bank.git
    cd S-Bank
+   ```
 
-## 6. Modelo de Negócio e Visão de Futuro
+---
+
+##  6. Modelo de Negócio e Visão de Futuro
 
 Por possuir arquitetura leve, baixo custo operacional e interface personalizável, o **S-Bank** foi projetado para evoluir como uma solução **White-Label** (marca branca) e **SaaS B2B** adaptável a diferentes cenários reais:
 
@@ -99,7 +104,7 @@ Por possuir arquitetura leve, baixo custo operacional e interface personalizáve
 
 ---
 
-##  7. Equipe de Desenvolvimento
+## 👥 7. Equipe de Desenvolvimento
 
 - **Carlos**
 - **Fernanda**
