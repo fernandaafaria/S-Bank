@@ -72,7 +72,7 @@ Para validação rápida das regras de autenticação, saldo e movimentações, 
 
 ---
 
-##  5. Arquitetura e Infraestrutura
+## 5. Arquitetura e Infraestrutura
 
 ### Pré-requisitos
 * **Java Development Kit (JDK):** Versão 8 ou superior instalada.
@@ -82,11 +82,22 @@ Para validação rápida das regras de autenticação, saldo e movimentações, 
 
 1. **Clone o repositório:**
    ```bash
-   git clone https://github.com/fernandaafaria/S-Bank.git
+   git clone [https://github.com/fernandaafaria/S-Bank.git](https://github.com/fernandaafaria/S-Bank.git)
    cd S-Bank
    ```
+2. **Execute a aplicação:** Abra o projeto na sua IDE e execute a classe principal `Main.java`.
 
----
+### Ambiente de Execução e Armazenamento
+
+- **Aplicação Desktop (Java Swing/AWT):**
+  - **Runtime:** Executada sobre a **JVM (Java Virtual Machine)**, garantindo portabilidade entre **Windows, Linux e macOS** sem alteração de código.
+  - **Requisitos de Hardware:** Baixo consumo de recursos (processador dual-core, mínimo de 512 MB de RAM e 50 MB em disco).
+  - **Persistência e Dados:** Arquitetura **100% em memória (RAM)** utilizando vetores paralelos e `ArrayList` (sem dependência de banco de dados externo), com gravação local em disco via `java.io` apenas para exportação do recibo (`comprovante_sbank.txt`).
+  - **Conectividade:** Operação totalmente **offline**.
+
+- **Protótipo Web (GitHub Pages):**
+  - **Hospedagem e Rede:** Infraestrutura estática distribuída via **GitHub Pages** com tráfego criptografado via protocolo **HTTPS**.
+  - **Execução Client-Side:** Renderizado diretamente no navegador (**HTML5, CSS3 e JavaScript**), sem necessidade de servidor backend, integrando o widget externo **VLibras** (tradução 3D) e a **Web Speech API** nativa para leitura em áudio.
 
 ##  6. Modelo de Negócio e Visão de Futuro
 
