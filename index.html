@@ -265,6 +265,20 @@
             padding: 14px;
         }
 
+        .login-actions {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            width: 100%;
+            margin-top: 14px;
+        }
+
+        .btn-login-sec {
+            padding: 11px 12px;
+            font-size: 13px;
+            border-radius: 14px;
+        }
+
         /* ================= ESTRUTURA DO APP ================= */
         .app-layout {
             display: flex;
@@ -724,10 +738,9 @@
             <button class="btn" aria-label="Apagar dígito" onclick="digitar('←')">←</button>
         </div>
 
-        <div style="margin-top: 16px;">
-            <a href="./javadoc/" target="_blank" rel="noopener noreferrer" class="link-btn" style="text-decoration: none; font-size: 12px;">
-                📄 Documentação Técnica (Javadoc) ↗
-            </a>
+        <div class="login-actions">
+            <button type="button" class="btn btn-login-sec" onclick="abrirAvisoFuturo('senha')">Esqueci minha senha</button>
+            <button type="button" class="btn btn-light-blue btn-login-sec" onclick="abrirAvisoFuturo('conta')">Criar conta</button>
         </div>
     </div>
 </div>
@@ -1028,6 +1041,22 @@
     function dataHoraAtual() {
         const agora = new Date();
         return agora.toLocaleDateString("pt-BR") + " " + agora.toLocaleTimeString("pt-BR", { hour: "2-digit", minute: "2-digit" });
+    }
+
+    function abrirAvisoFuturo(tipo) {
+        let msg = "";
+        if (tipo === "senha") {
+            msg = "Recuperação de senha prevista para a próxima atualização!\n\n" +
+                "Para testar esta versão de demonstração:\n" +
+                "• Cartão 0001 — PIN: 1234\n" +
+                "• Cartão 0002 — PIN: 0000";
+        } else {
+            msg = "Cadastro de novas contas previsto para a próxima atualização!\n\n" +
+                "Nesta versão de demonstração, os dados ficam em 3 vetores fixos na memória (Cartões 0001 e 0002). " +
+                "Na próxima etapa do S-Bank, integraremos um banco de dados para cadastrar novos usuários e salvar os saldos permanentemente.";
+        }
+        falar(msg);
+        alert(msg);
     }
 
     // ================= LÓGICA DE LOGIN =================
